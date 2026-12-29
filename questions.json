@@ -1,0 +1,1960 @@
+{
+ "title": "Savvas Elevate Science Grade 4",
+ "questions": [
+  {
+   "id": "g4_q1",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is usually the first step in an investigation?",
+   "choices": [
+    "Ask a question",
+    "Share results",
+    "Draw a conclusion",
+    "Make a graph"
+   ],
+   "answer": 0,
+   "tip": "Science starts with wondering.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g4_q2",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is a testable prediction called?",
+   "choices": [
+    "Hypothesis",
+    "Result",
+    "Conclusion",
+    "Material"
+   ],
+   "answer": 0,
+   "tip": "It is made before testing.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g4_q3",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "In a fair test, how many variables do you change on purpose?",
+   "choices": [
+    "One",
+    "Two",
+    "All of them",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Then you know what caused the result.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g4_q4",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Which is an observation?",
+   "choices": [
+    "The leaf is green",
+    "The plant will die",
+    "Plants are best",
+    "It may rain"
+   ],
+   "answer": 0,
+   "tip": "Observations use your senses.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g4_q5",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "You test how light affects plant height. What must stay the same?",
+   "choices": [
+    "Amount of water",
+    "Amount of light",
+    "Final height",
+    "The results"
+   ],
+   "answer": 0,
+   "tip": "Control everything except what you test.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g4_q6",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L1: Energy, Speed, and Moving Objects",
+   "difficulty": "easy",
+   "q": "What is the ability to cause change or do work?",
+   "choices": [
+    "Energy",
+    "Speed",
+    "Matter",
+    "Distance"
+   ],
+   "answer": 0,
+   "tip": "Moving things have it.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q7",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L1: Energy, Speed, and Moving Objects",
+   "difficulty": "easy",
+   "q": "What tells how fast an object moves?",
+   "choices": [
+    "Speed",
+    "Mass",
+    "Color",
+    "Volume"
+   ],
+   "answer": 0,
+   "tip": "Distance over time.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q8",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L1: Energy, Speed, and Moving Objects",
+   "difficulty": "medium",
+   "q": "A car goes 100 km in 2 hours. What is its speed?",
+   "choices": [
+    "50 km per hour",
+    "100 km per hour",
+    "200 km per hour",
+    "2 km per hour"
+   ],
+   "answer": 0,
+   "tip": "Divide distance by time.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q9",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L1: Energy, Speed, and Moving Objects",
+   "difficulty": "medium",
+   "q": "Two equal balls roll. Which has more energy?",
+   "choices": [
+    "The faster ball",
+    "The slower ball",
+    "Both the same",
+    "Neither"
+   ],
+   "answer": 0,
+   "tip": "More speed means more energy.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q10",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L1: Energy, Speed, and Moving Objects",
+   "difficulty": "hard",
+   "q": "A truck and a bike move at the same speed. Which has more motion energy?",
+   "choices": [
+    "The truck",
+    "The bike",
+    "Equal energy",
+    "Neither has any"
+   ],
+   "answer": 0,
+   "tip": "Think about mass.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q11",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L2: Collisions",
+   "difficulty": "easy",
+   "q": "What is it called when two objects bump into each other?",
+   "choices": [
+    "Collision",
+    "Circuit",
+    "Conversion",
+    "Erosion"
+   ],
+   "answer": 0,
+   "tip": "Think of bumper cars.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q12",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L2: Collisions",
+   "difficulty": "easy",
+   "q": "A bat hits a ball. What passes to the ball?",
+   "choices": [
+    "Energy",
+    "Color",
+    "Temperature only",
+    "Nothing"
+   ],
+   "answer": 0,
+   "tip": "The ball speeds away.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q13",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L2: Collisions",
+   "difficulty": "medium",
+   "q": "Which collision transfers the most energy?",
+   "choices": [
+    "A fast, heavy cart",
+    "A slow, light cart",
+    "A still cart",
+    "A slow toy"
+   ],
+   "answer": 0,
+   "tip": "Speed and mass both matter.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q14",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L2: Collisions",
+   "difficulty": "medium",
+   "q": "Why do you hear a sound when objects collide?",
+   "choices": [
+    "Some energy becomes sound",
+    "Energy is destroyed",
+    "Mass disappears",
+    "Air stops moving"
+   ],
+   "answer": 0,
+   "tip": "Energy changes form.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q15",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L2: Collisions",
+   "difficulty": "hard",
+   "q": "A moving marble hits a still one. What most likely happens?",
+   "choices": [
+    "The first slows, the second moves",
+    "Both speed up",
+    "The first speeds up",
+    "Nothing changes"
+   ],
+   "answer": 0,
+   "tip": "Energy is shared.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q16",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L3: Energy Transfer",
+   "difficulty": "easy",
+   "q": "Heat moves from a warmer object to a what?",
+   "choices": [
+    "Cooler object",
+    "Hotter object",
+    "Brighter object",
+    "Louder object"
+   ],
+   "answer": 0,
+   "tip": "Warm to cool.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q17",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L3: Energy Transfer",
+   "difficulty": "easy",
+   "q": "Which carries energy from the Sun to Earth?",
+   "choices": [
+    "Light",
+    "Sound",
+    "Wind",
+    "Electric wires"
+   ],
+   "answer": 0,
+   "tip": "It crosses empty space.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q18",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L3: Energy Transfer",
+   "difficulty": "medium",
+   "q": "A metal spoon in hot soup gets warm. Why?",
+   "choices": [
+    "Heat is conducted",
+    "Soup makes light",
+    "The spoon makes energy",
+    "Cold flows out of soup"
+   ],
+   "answer": 0,
+   "tip": "Touching objects pass heat.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q19",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L3: Energy Transfer",
+   "difficulty": "medium",
+   "q": "How does a drum send energy to your ear?",
+   "choices": [
+    "Sound waves",
+    "Light rays",
+    "Magnets",
+    "Gravity"
+   ],
+   "answer": 0,
+   "tip": "Vibrations travel through air.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q20",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L3: Energy Transfer",
+   "difficulty": "hard",
+   "q": "Which shows electrical energy moving from place to place?",
+   "choices": [
+    "Current in a wire",
+    "A rock on a shelf",
+    "A closed book",
+    "An unlit match"
+   ],
+   "answer": 0,
+   "tip": "Think of charges flowing.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q21",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L4: Electric Circuits",
+   "difficulty": "easy",
+   "q": "What is the path that electric current follows?",
+   "choices": [
+    "Circuit",
+    "Orbit",
+    "Wavelength",
+    "Fossil"
+   ],
+   "answer": 0,
+   "tip": "It is a loop.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q22",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L4: Electric Circuits",
+   "difficulty": "easy",
+   "q": "Which material is a good conductor?",
+   "choices": [
+    "Copper",
+    "Rubber",
+    "Plastic",
+    "Dry wood"
+   ],
+   "answer": 0,
+   "tip": "Metals conduct well.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q23",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L4: Electric Circuits",
+   "difficulty": "medium",
+   "q": "When will a bulb light?",
+   "choices": [
+    "The circuit is closed",
+    "The switch is open",
+    "A wire is cut",
+    "There is no battery"
+   ],
+   "answer": 0,
+   "tip": "The loop must be complete.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q24",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L4: Electric Circuits",
+   "difficulty": "medium",
+   "q": "What does a switch do?",
+   "choices": [
+    "Opens or closes the circuit",
+    "Stores all the energy",
+    "Makes copper",
+    "Measures speed"
+   ],
+   "answer": 0,
+   "tip": "Think of a light switch.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q25",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Energy and Motion",
+   "lesson": "L4: Electric Circuits",
+   "difficulty": "hard",
+   "q": "In a series circuit, one bulb is removed. What happens?",
+   "choices": [
+    "The other bulbs go out",
+    "Others get brighter",
+    "Nothing changes",
+    "The battery grows"
+   ],
+   "answer": 0,
+   "tip": "There is only one path.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q26",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L1: Energy Conversions",
+   "difficulty": "easy",
+   "q": "What does a lamp change electrical energy into?",
+   "choices": [
+    "Light and heat",
+    "Food",
+    "Water",
+    "Coal"
+   ],
+   "answer": 0,
+   "tip": "Touch is not needed to see it.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q27",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L1: Energy Conversions",
+   "difficulty": "easy",
+   "q": "What energy is stored in food and batteries?",
+   "choices": [
+    "Chemical",
+    "Sound",
+    "Light",
+    "Wind"
+   ],
+   "answer": 0,
+   "tip": "It is stored in substances.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q28",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L1: Energy Conversions",
+   "difficulty": "medium",
+   "q": "A fan mainly changes electrical energy into what?",
+   "choices": [
+    "Motion",
+    "Chemical energy",
+    "Light",
+    "Nuclear energy"
+   ],
+   "answer": 0,
+   "tip": "The blades spin.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q29",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L1: Energy Conversions",
+   "difficulty": "medium",
+   "q": "What does a solar cell do?",
+   "choices": [
+    "Changes light to electricity",
+    "Changes sound to coal",
+    "Makes sunlight",
+    "Stores water"
+   ],
+   "answer": 0,
+   "tip": "Solar means Sun.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q30",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L1: Energy Conversions",
+   "difficulty": "hard",
+   "q": "Which order fits a flashlight?",
+   "choices": [
+    "Chemical, electrical, light",
+    "Light, chemical, sound",
+    "Heat, wind, chemical",
+    "Motion, food, light"
+   ],
+   "answer": 0,
+   "tip": "Start at the battery.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q31",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L2: Nonrenewable Energy Sources",
+   "difficulty": "easy",
+   "q": "Which is a fossil fuel?",
+   "choices": [
+    "Coal",
+    "Wind",
+    "Sunlight",
+    "Moving water"
+   ],
+   "answer": 0,
+   "tip": "It is dug from the ground.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q32",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L2: Nonrenewable Energy Sources",
+   "difficulty": "easy",
+   "q": "A nonrenewable resource is one that what?",
+   "choices": [
+    "Cannot be replaced quickly",
+    "Never runs out",
+    "Grows each day",
+    "Comes only from wind"
+   ],
+   "answer": 0,
+   "tip": "It is limited.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q33",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L2: Nonrenewable Energy Sources",
+   "difficulty": "medium",
+   "q": "What did fossil fuels form from?",
+   "choices": [
+    "Ancient living things",
+    "Melted plastic",
+    "Rainwater",
+    "Moonlight"
+   ],
+   "answer": 0,
+   "tip": "It took millions of years.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q34",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L2: Nonrenewable Energy Sources",
+   "difficulty": "medium",
+   "q": "What is one problem with burning fossil fuels?",
+   "choices": [
+    "It pollutes the air",
+    "It makes no heat",
+    "It creates more coal",
+    "It cools every city"
+   ],
+   "answer": 0,
+   "tip": "Think of smoke.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q35",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L2: Nonrenewable Energy Sources",
+   "difficulty": "hard",
+   "q": "Which fuel is used in nuclear power plants?",
+   "choices": [
+    "Uranium",
+    "Wood",
+    "Sunlight",
+    "Wind"
+   ],
+   "answer": 0,
+   "tip": "It is a metal mined from rock.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q36",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L3: Renewable Energy Sources",
+   "difficulty": "easy",
+   "q": "Which source is renewable?",
+   "choices": [
+    "Wind",
+    "Oil",
+    "Coal",
+    "Natural gas"
+   ],
+   "answer": 0,
+   "tip": "Nature keeps supplying it.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q37",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L3: Renewable Energy Sources",
+   "difficulty": "easy",
+   "q": "What energy comes from the Sun?",
+   "choices": [
+    "Solar",
+    "Geothermal",
+    "Fossil",
+    "Nuclear fuel"
+   ],
+   "answer": 0,
+   "tip": "Sol means Sun.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q38",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L3: Renewable Energy Sources",
+   "difficulty": "medium",
+   "q": "What does a hydroelectric dam use?",
+   "choices": [
+    "Moving water",
+    "Burning oil",
+    "Uranium",
+    "Coal"
+   ],
+   "answer": 0,
+   "tip": "Hydro means water.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q39",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L3: Renewable Energy Sources",
+   "difficulty": "medium",
+   "q": "Geothermal energy comes from where?",
+   "choices": [
+    "Heat inside Earth",
+    "Ocean tides",
+    "Clouds",
+    "The Moon"
+   ],
+   "answer": 0,
+   "tip": "Geo means Earth.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q40",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Human Uses of Energy",
+   "lesson": "L3: Renewable Energy Sources",
+   "difficulty": "hard",
+   "q": "What is a limit of solar panels?",
+   "choices": [
+    "They make less without sunlight",
+    "They burn coal",
+    "They use up the Sun",
+    "They work only at night"
+   ],
+   "answer": 0,
+   "tip": "Think of cloudy days.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g4_q41",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L1: Properties of Waves",
+   "difficulty": "easy",
+   "q": "What is the highest point of a wave?",
+   "choices": [
+    "Crest",
+    "Trough",
+    "Middle",
+    "Edge"
+   ],
+   "answer": 0,
+   "tip": "The top.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q42",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L1: Properties of Waves",
+   "difficulty": "easy",
+   "q": "What is the lowest point of a wave?",
+   "choices": [
+    "Trough",
+    "Crest",
+    "Peak",
+    "Amplitude"
+   ],
+   "answer": 0,
+   "tip": "The bottom.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q43",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L1: Properties of Waves",
+   "difficulty": "medium",
+   "q": "What is the distance from one crest to the next?",
+   "choices": [
+    "Wavelength",
+    "Amplitude",
+    "Volume",
+    "Speed"
+   ],
+   "answer": 0,
+   "tip": "It is a length.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q44",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L1: Properties of Waves",
+   "difficulty": "medium",
+   "q": "A louder sound has a greater what?",
+   "choices": [
+    "Amplitude",
+    "Color",
+    "Mass",
+    "Distance"
+   ],
+   "answer": 0,
+   "tip": "Taller waves carry more energy.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q45",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L1: Properties of Waves",
+   "difficulty": "hard",
+   "q": "More waves pass each second. What increased?",
+   "choices": [
+    "Frequency",
+    "Wavelength",
+    "Trough depth",
+    "Mass"
+   ],
+   "answer": 0,
+   "tip": "Frequency counts waves in time.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q46",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L2: Patterns of Waves",
+   "difficulty": "easy",
+   "q": "Which needs matter to travel?",
+   "choices": [
+    "Sound",
+    "Light",
+    "Sunlight",
+    "Starlight"
+   ],
+   "answer": 0,
+   "tip": "Space is silent.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q47",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L2: Patterns of Waves",
+   "difficulty": "easy",
+   "q": "What happens when light hits a mirror?",
+   "choices": [
+    "It reflects",
+    "It dissolves",
+    "It freezes",
+    "It stops forever"
+   ],
+   "answer": 0,
+   "tip": "It bounces.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q48",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L2: Patterns of Waves",
+   "difficulty": "medium",
+   "q": "A wave bends entering water. What is this?",
+   "choices": [
+    "Refraction",
+    "Erosion",
+    "Collision",
+    "Conduction"
+   ],
+   "answer": 0,
+   "tip": "A straw looks broken.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q49",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L2: Patterns of Waves",
+   "difficulty": "medium",
+   "q": "Which code uses dots and dashes?",
+   "choices": [
+    "Morse code",
+    "Bar graph",
+    "Map key",
+    "Food web"
+   ],
+   "answer": 0,
+   "tip": "It sends messages in pulses.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q50",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Waves and Information",
+   "lesson": "L2: Patterns of Waves",
+   "difficulty": "hard",
+   "q": "How do computers often store information?",
+   "choices": [
+    "As patterns of 0s and 1s",
+    "As rocks",
+    "As smells",
+    "As single colors only"
+   ],
+   "answer": 0,
+   "tip": "This is digital.",
+   "svg": "sound_describe"
+  },
+  {
+   "id": "g4_q51",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L2: Patterns of Earth's Features",
+   "difficulty": "easy",
+   "q": "What shows the shape and height of land?",
+   "choices": [
+    "Topographic map",
+    "Calendar",
+    "Bar graph",
+    "Food chain"
+   ],
+   "answer": 0,
+   "tip": "It has contour lines.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q52",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L2: Patterns of Earth's Features",
+   "difficulty": "easy",
+   "q": "What is a very deep valley in the ocean floor?",
+   "choices": [
+    "Trench",
+    "Plateau",
+    "Dune",
+    "Delta"
+   ],
+   "answer": 0,
+   "tip": "The deepest places.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q53",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L2: Patterns of Earth's Features",
+   "difficulty": "medium",
+   "q": "Where do many earthquakes and volcanoes occur?",
+   "choices": [
+    "Along plate boundaries",
+    "Only in forests",
+    "Only at the poles",
+    "In the clouds"
+   ],
+   "answer": 0,
+   "tip": "Look at the Ring of Fire.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q54",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L2: Patterns of Earth's Features",
+   "difficulty": "medium",
+   "q": "Contour lines close together show what?",
+   "choices": [
+    "A steep slope",
+    "Flat land",
+    "A lake",
+    "A road"
+   ],
+   "answer": 0,
+   "tip": "Height changes quickly.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q55",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L2: Patterns of Earth's Features",
+   "difficulty": "hard",
+   "q": "What is the Ring of Fire?",
+   "choices": [
+    "Volcanoes around the Pacific",
+    "A desert in Africa",
+    "Rings around the Sun",
+    "A forest fire"
+   ],
+   "answer": 0,
+   "tip": "It circles an ocean.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q56",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L3: Rocks, Minerals, and Soil",
+   "difficulty": "easy",
+   "q": "Which rock forms from cooled magma or lava?",
+   "choices": [
+    "Igneous",
+    "Sedimentary",
+    "Metamorphic",
+    "Soil"
+   ],
+   "answer": 0,
+   "tip": "Think of fire.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q57",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L3: Rocks, Minerals, and Soil",
+   "difficulty": "easy",
+   "q": "What is soil partly made of?",
+   "choices": [
+    "Broken rock and dead matter",
+    "Only metal",
+    "Only plastic",
+    "Only salt"
+   ],
+   "answer": 0,
+   "tip": "It also holds air and water.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q58",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L3: Rocks, Minerals, and Soil",
+   "difficulty": "medium",
+   "q": "Which rock forms from pressed layers?",
+   "choices": [
+    "Sedimentary",
+    "Igneous",
+    "Lava",
+    "Crystal glass"
+   ],
+   "answer": 0,
+   "tip": "Layers of sediment.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q59",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L3: Rocks, Minerals, and Soil",
+   "difficulty": "medium",
+   "q": "What is a mineral's streak?",
+   "choices": [
+    "The color of its powder",
+    "Its weight",
+    "Its smell",
+    "Its age"
+   ],
+   "answer": 0,
+   "tip": "Rub it on a tile.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q60",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L3: Rocks, Minerals, and Soil",
+   "difficulty": "hard",
+   "q": "Heat and pressure change a rock into which type?",
+   "choices": [
+    "Metamorphic",
+    "Igneous",
+    "Sediment",
+    "Humus"
+   ],
+   "answer": 0,
+   "tip": "Meta means change.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q61",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L4: Weathering and Erosion",
+   "difficulty": "easy",
+   "q": "What breaks rock into smaller pieces?",
+   "choices": [
+    "Weathering",
+    "Deposition",
+    "Reflection",
+    "Digestion"
+   ],
+   "answer": 0,
+   "tip": "Breaking, not moving.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q62",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L4: Weathering and Erosion",
+   "difficulty": "easy",
+   "q": "What moves sediment to new places?",
+   "choices": [
+    "Erosion",
+    "Weathering",
+    "Melting rock",
+    "Growth"
+   ],
+   "answer": 0,
+   "tip": "Moving, not breaking.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q63",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L4: Weathering and Erosion",
+   "difficulty": "medium",
+   "q": "Which can cause erosion?",
+   "choices": [
+    "Flowing water",
+    "A still shadow",
+    "A closed box",
+    "Silence"
+   ],
+   "answer": 0,
+   "tip": "It carries material.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q64",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L4: Weathering and Erosion",
+   "difficulty": "medium",
+   "q": "What is dropping sediment called?",
+   "choices": [
+    "Deposition",
+    "Erosion",
+    "Weathering",
+    "Eruption"
+   ],
+   "answer": 0,
+   "tip": "Think deposit.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q65",
+   "unit": "2nd Trimester",
+   "module": "Topic (4): Earth's Features",
+   "lesson": "L4: Weathering and Erosion",
+   "difficulty": "hard",
+   "q": "Water freezes in a crack. What happens to the rock?",
+   "choices": [
+    "The crack widens",
+    "It becomes metal",
+    "The crack heals",
+    "It gets younger"
+   ],
+   "answer": 0,
+   "tip": "Ice takes more space.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q66",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L1: Pattern in Fossils and Rock Formations",
+   "difficulty": "easy",
+   "q": "What is the preserved trace of an ancient living thing?",
+   "choices": [
+    "Fossil",
+    "Mineral",
+    "Magma",
+    "Circuit"
+   ],
+   "answer": 0,
+   "tip": "Bones or footprints.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q67",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L1: Pattern in Fossils and Rock Formations",
+   "difficulty": "easy",
+   "q": "In which rock are most fossils found?",
+   "choices": [
+    "Sedimentary",
+    "Igneous",
+    "Melted",
+    "Lava"
+   ],
+   "answer": 0,
+   "tip": "Layers bury remains.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q68",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L1: Pattern in Fossils and Rock Formations",
+   "difficulty": "medium",
+   "q": "In undisturbed layers, where is the oldest rock?",
+   "choices": [
+    "At the bottom",
+    "At the top",
+    "In the middle",
+    "Everywhere"
+   ],
+   "answer": 0,
+   "tip": "It was laid down first.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q69",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L1: Pattern in Fossils and Rock Formations",
+   "difficulty": "medium",
+   "q": "Which is a trace fossil?",
+   "choices": [
+    "A footprint",
+    "A skull",
+    "A tooth",
+    "A shell"
+   ],
+   "answer": 0,
+   "tip": "It shows activity.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q70",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L1: Pattern in Fossils and Rock Formations",
+   "difficulty": "hard",
+   "q": "The same fossil is in two distant layers. What does it suggest?",
+   "choices": [
+    "The layers are similar in age",
+    "Both formed today",
+    "Neither has sediment",
+    "The fossil is alive"
+   ],
+   "answer": 0,
+   "tip": "Index fossils help compare.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q71",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L2: Evidence of Change from Fossils and Rock Formations",
+   "difficulty": "easy",
+   "q": "Fish fossils on a mountain show the area was once what?",
+   "choices": [
+    "Under water",
+    "A desert",
+    "Covered in lava",
+    "A city"
+   ],
+   "answer": 0,
+   "tip": "Where do fish live?",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q72",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L2: Evidence of Change from Fossils and Rock Formations",
+   "difficulty": "easy",
+   "q": "Fossils help scientists learn about what?",
+   "choices": [
+    "Life long ago",
+    "Tomorrow's weather",
+    "Electric current",
+    "Sound volume"
+   ],
+   "answer": 0,
+   "tip": "They are old evidence.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q73",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L2: Evidence of Change from Fossils and Rock Formations",
+   "difficulty": "medium",
+   "q": "Fern fossils in a cold place suggest its climate was once what?",
+   "choices": [
+    "Warmer and wetter",
+    "Always icy",
+    "The same",
+    "Airless"
+   ],
+   "answer": 0,
+   "tip": "Where do ferns grow?",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q74",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L2: Evidence of Change from Fossils and Rock Formations",
+   "difficulty": "medium",
+   "q": "What usually carves a deep canyon?",
+   "choices": [
+    "A river over a long time",
+    "One rainy day",
+    "Sunlight",
+    "Plant roots in a week"
+   ],
+   "answer": 0,
+   "tip": "Slow and steady.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q75",
+   "unit": "2nd Trimester",
+   "module": "Topic (6): The History of Planet Earth",
+   "lesson": "L2: Evidence of Change from Fossils and Rock Formations",
+   "difficulty": "hard",
+   "q": "A tilted rock layer is evidence of what?",
+   "choices": [
+    "Earth's crust moved",
+    "Layers form tilted only",
+    "No change happened",
+    "The rock is new"
+   ],
+   "answer": 0,
+   "tip": "Layers usually form flat.",
+   "svg": "landforms"
+  },
+  {
+   "id": "g4_q76",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L1: Internal Structures and Functions of Plants",
+   "difficulty": "easy",
+   "q": "Which tissue carries water up a plant?",
+   "choices": [
+    "Xylem",
+    "Phloem",
+    "Petal",
+    "Bark"
+   ],
+   "answer": 0,
+   "tip": "It starts at the roots.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q77",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L1: Internal Structures and Functions of Plants",
+   "difficulty": "easy",
+   "q": "Where does most photosynthesis happen?",
+   "choices": [
+    "Chloroplasts",
+    "Roots",
+    "Seeds",
+    "Bark"
+   ],
+   "answer": 0,
+   "tip": "They are green.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q78",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L1: Internal Structures and Functions of Plants",
+   "difficulty": "medium",
+   "q": "What does phloem carry?",
+   "choices": [
+    "Food made in leaves",
+    "Only air",
+    "Soil",
+    "Sunlight"
+   ],
+   "answer": 0,
+   "tip": "Sugar travels in it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q79",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L1: Internal Structures and Functions of Plants",
+   "difficulty": "medium",
+   "q": "What do plants release during photosynthesis?",
+   "choices": [
+    "Oxygen",
+    "Soil",
+    "Smoke",
+    "Salt"
+   ],
+   "answer": 0,
+   "tip": "Animals breathe it.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q80",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L1: Internal Structures and Functions of Plants",
+   "difficulty": "hard",
+   "q": "If the xylem is blocked, what happens first?",
+   "choices": [
+    "Leaves do not get enough water",
+    "Flowers make more xylem",
+    "Roots make sunlight",
+    "Nothing"
+   ],
+   "answer": 0,
+   "tip": "Think of a blocked straw.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q81",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L2: External Structures and Functions of Plants",
+   "difficulty": "easy",
+   "q": "Which part takes in water?",
+   "choices": [
+    "Roots",
+    "Petals",
+    "Fruit",
+    "Flower"
+   ],
+   "answer": 0,
+   "tip": "Usually underground.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q82",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L2: External Structures and Functions of Plants",
+   "difficulty": "easy",
+   "q": "Which part holds a plant up?",
+   "choices": [
+    "Stem",
+    "Seed",
+    "Pollen",
+    "Petal"
+   ],
+   "answer": 0,
+   "tip": "It supports leaves.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q83",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L2: External Structures and Functions of Plants",
+   "difficulty": "medium",
+   "q": "Why are many flowers brightly colored?",
+   "choices": [
+    "To attract pollinators",
+    "To store water",
+    "To make soil",
+    "To scare rain"
+   ],
+   "answer": 0,
+   "tip": "Think of bees.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q84",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L2: External Structures and Functions of Plants",
+   "difficulty": "medium",
+   "q": "What do a cactus's spines do?",
+   "choices": [
+    "Protect it from animals",
+    "Attract fish",
+    "Take in soil",
+    "Make seeds"
+   ],
+   "answer": 0,
+   "tip": "They are sharp.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q85",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L2: External Structures and Functions of Plants",
+   "difficulty": "hard",
+   "q": "Why do many rainforest leaves have pointed tips?",
+   "choices": [
+    "To drain off rain",
+    "To catch snow",
+    "To store sand",
+    "To stop light"
+   ],
+   "answer": 0,
+   "tip": "Too much water can harm leaves.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q86",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L3: Internal Structures and Functions of Animals",
+   "difficulty": "easy",
+   "q": "Which organ pumps blood?",
+   "choices": [
+    "Heart",
+    "Lung",
+    "Stomach",
+    "Brain"
+   ],
+   "answer": 0,
+   "tip": "It beats.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q87",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L3: Internal Structures and Functions of Animals",
+   "difficulty": "easy",
+   "q": "What do lungs take in?",
+   "choices": [
+    "Oxygen",
+    "Food",
+    "Blood cells",
+    "Bones"
+   ],
+   "answer": 0,
+   "tip": "Breathe in.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q88",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L3: Internal Structures and Functions of Animals",
+   "difficulty": "medium",
+   "q": "What do fish use to get oxygen from water?",
+   "choices": [
+    "Gills",
+    "Fins",
+    "Scales",
+    "Tail"
+   ],
+   "answer": 0,
+   "tip": "Found behind the head.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q89",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L3: Internal Structures and Functions of Animals",
+   "difficulty": "medium",
+   "q": "What does a skeleton do?",
+   "choices": [
+    "Supports and protects",
+    "Digests food",
+    "Makes light",
+    "Pumps air"
+   ],
+   "answer": 0,
+   "tip": "Think of the skull.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q90",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L3: Internal Structures and Functions of Animals",
+   "difficulty": "hard",
+   "q": "Why does a bird's hollow bone help it?",
+   "choices": [
+    "It makes the bird lighter",
+    "It holds food",
+    "It makes it swim",
+    "It stops breathing"
+   ],
+   "answer": 0,
+   "tip": "Flying takes effort.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q91",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L4: External Structures and Functions of Animals",
+   "difficulty": "easy",
+   "q": "What helps a fish swim?",
+   "choices": [
+    "Fins",
+    "Feathers",
+    "Hooves",
+    "Antlers"
+   ],
+   "answer": 0,
+   "tip": "They push water.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q92",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L4: External Structures and Functions of Animals",
+   "difficulty": "easy",
+   "q": "What keeps a polar bear warm?",
+   "choices": [
+    "Thick fur and fat",
+    "Thin skin",
+    "Gills",
+    "Scales"
+   ],
+   "answer": 0,
+   "tip": "Insulation.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q93",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L4: External Structures and Functions of Animals",
+   "difficulty": "medium",
+   "q": "Why does a duck have webbed feet?",
+   "choices": [
+    "To paddle",
+    "To dig deep",
+    "To climb",
+    "To hear"
+   ],
+   "answer": 0,
+   "tip": "Think of a flipper.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q94",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L4: External Structures and Functions of Animals",
+   "difficulty": "medium",
+   "q": "How does camouflage help an animal?",
+   "choices": [
+    "It helps it hide",
+    "It makes it louder",
+    "It adds bones",
+    "It digests food"
+   ],
+   "answer": 0,
+   "tip": "It blends in.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q95",
+   "unit": "3rd Trimester",
+   "module": "Topic (7): Structures and Functions",
+   "lesson": "L4: External Structures and Functions of Animals",
+   "difficulty": "hard",
+   "q": "Which beak best cracks hard seeds?",
+   "choices": [
+    "Short and thick",
+    "Long and thin",
+    "Flat and wide",
+    "Soft and curved"
+   ],
+   "answer": 0,
+   "tip": "Like a nutcracker.",
+   "svg": "plant_parts"
+  },
+  {
+   "id": "g4_q96",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L1: Circulatory and Respiratory Systems",
+   "difficulty": "easy",
+   "q": "Which system moves blood around the body?",
+   "choices": [
+    "Circulatory",
+    "Nervous",
+    "Digestive",
+    "Skeletal"
+   ],
+   "answer": 0,
+   "tip": "Think circle.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q97",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L1: Circulatory and Respiratory Systems",
+   "difficulty": "easy",
+   "q": "Which organs do you breathe with?",
+   "choices": [
+    "Lungs",
+    "Kidneys",
+    "Bones",
+    "Muscles of the hand"
+   ],
+   "answer": 0,
+   "tip": "In your chest.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q98",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L1: Circulatory and Respiratory Systems",
+   "difficulty": "medium",
+   "q": "Which vessels carry blood away from the heart?",
+   "choices": [
+    "Arteries",
+    "Veins",
+    "Nerves",
+    "Airways"
+   ],
+   "answer": 0,
+   "tip": "A for away.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q99",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L1: Circulatory and Respiratory Systems",
+   "difficulty": "medium",
+   "q": "What gas do you breathe out more of?",
+   "choices": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Helium",
+    "Hydrogen"
+   ],
+   "answer": 0,
+   "tip": "A waste gas.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q100",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L1: Circulatory and Respiratory Systems",
+   "difficulty": "hard",
+   "q": "Why does your heart beat faster when you run?",
+   "choices": [
+    "Muscles need more oxygen",
+    "Bones grow",
+    "You need less air",
+    "Digestion stops forever"
+   ],
+   "answer": 0,
+   "tip": "Working muscles need supplies.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q101",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L2: Skeleton, Muscles, and Skin",
+   "difficulty": "easy",
+   "q": "What protects your brain?",
+   "choices": [
+    "Skull",
+    "Ribs",
+    "Skin of the hand",
+    "Spine only"
+   ],
+   "answer": 0,
+   "tip": "A bony case.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q102",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L2: Skeleton, Muscles, and Skin",
+   "difficulty": "easy",
+   "q": "What is the body's largest organ?",
+   "choices": [
+    "Skin",
+    "Heart",
+    "Brain",
+    "Liver"
+   ],
+   "answer": 0,
+   "tip": "It covers you.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q103",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L2: Skeleton, Muscles, and Skin",
+   "difficulty": "medium",
+   "q": "Where do two bones meet?",
+   "choices": [
+    "Joint",
+    "Nerve",
+    "Vein",
+    "Gland"
+   ],
+   "answer": 0,
+   "tip": "Your knee is one.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q104",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L2: Skeleton, Muscles, and Skin",
+   "difficulty": "medium",
+   "q": "What connects muscle to bone?",
+   "choices": [
+    "Tendon",
+    "Artery",
+    "Neuron",
+    "Lung"
+   ],
+   "answer": 0,
+   "tip": "Feel behind your ankle.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q105",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L2: Skeleton, Muscles, and Skin",
+   "difficulty": "hard",
+   "q": "How do muscles move your arm?",
+   "choices": [
+    "In pairs that pull",
+    "By pushing only",
+    "Without bones",
+    "By breathing"
+   ],
+   "answer": 0,
+   "tip": "One pulls while one relaxes.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q106",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L3: Nervous System",
+   "difficulty": "easy",
+   "q": "Which organ controls the body?",
+   "choices": [
+    "Brain",
+    "Heart",
+    "Stomach",
+    "Lung"
+   ],
+   "answer": 0,
+   "tip": "You think with it.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q107",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L3: Nervous System",
+   "difficulty": "easy",
+   "q": "Which carry messages in the body?",
+   "choices": [
+    "Nerves",
+    "Bones",
+    "Hairs",
+    "Tendons"
+   ],
+   "answer": 0,
+   "tip": "Like wires.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q108",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L3: Nervous System",
+   "difficulty": "medium",
+   "q": "What connects the brain to most body nerves?",
+   "choices": [
+    "Spinal cord",
+    "Windpipe",
+    "Intestine",
+    "Artery"
+   ],
+   "answer": 0,
+   "tip": "It runs down your back.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q109",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L3: Nervous System",
+   "difficulty": "medium",
+   "q": "Which is a sense organ?",
+   "choices": [
+    "Ear",
+    "Rib",
+    "Kidney",
+    "Liver"
+   ],
+   "answer": 0,
+   "tip": "It gathers information.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q110",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L3: Nervous System",
+   "difficulty": "hard",
+   "q": "Why do you pull your hand from something hot so fast?",
+   "choices": [
+    "A reflex acts quickly",
+    "Bones decide",
+    "The heart thinks",
+    "Skin makes muscles"
+   ],
+   "answer": 0,
+   "tip": "The spinal cord helps.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q111",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L4: Digestive, Reproductive, and Other Systems",
+   "difficulty": "easy",
+   "q": "Where does digestion begin?",
+   "choices": [
+    "Mouth",
+    "Stomach",
+    "Small intestine",
+    "Lungs"
+   ],
+   "answer": 0,
+   "tip": "Chewing.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q112",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L4: Digestive, Reproductive, and Other Systems",
+   "difficulty": "easy",
+   "q": "Which organs filter waste from blood?",
+   "choices": [
+    "Kidneys",
+    "Lungs only",
+    "Bones",
+    "Eyes"
+   ],
+   "answer": 0,
+   "tip": "They make urine.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q113",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L4: Digestive, Reproductive, and Other Systems",
+   "difficulty": "medium",
+   "q": "Where are most nutrients absorbed?",
+   "choices": [
+    "Small intestine",
+    "Mouth",
+    "Food pipe",
+    "Windpipe"
+   ],
+   "answer": 0,
+   "tip": "A long tube after the stomach.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q114",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L4: Digestive, Reproductive, and Other Systems",
+   "difficulty": "medium",
+   "q": "What is the job of the reproductive system?",
+   "choices": [
+    "To produce offspring",
+    "To pump blood",
+    "To move bones",
+    "To see light"
+   ],
+   "answer": 0,
+   "tip": "New living things.",
+   "svg": "body"
+  },
+  {
+   "id": "g4_q115",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Human Body Systems",
+   "lesson": "L4: Digestive, Reproductive, and Other Systems",
+   "difficulty": "hard",
+   "q": "Which system fights germs?",
+   "choices": [
+    "Immune",
+    "Skeletal",
+    "Digestive",
+    "Muscular"
+   ],
+   "answer": 0,
+   "tip": "It defends you.",
+   "svg": "body"
+  }
+ ]
+}
